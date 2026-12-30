@@ -14,7 +14,7 @@
 <img src="img/photo02.jpg">
 <img src="img/photo03.jpg">
 <img src="img/photo04.jpg">
-<img src="img/photo01.jpg">
+<img src="img/photo05.jpg">
 
 
 なお設計は、最近話題の SolidCraft を利用した。設計時のバージョンは 0.63。
